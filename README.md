@@ -45,6 +45,7 @@ We will use Klassy to remove the titlebar and make the windows look how we want.
 		- Window Outline Style: Custom colour
 		- Custom Colour: #05d5ff
 		- Opacity: 38%
+  	- In order to disable the default outline, we also need to go back to `Settings -> Colors & Themes -> Window Decorations`. There, change the window border setting in the top bar (it will probably say `Theme default (...)` for you)
 - **Hiding the titlebar:**
 	- `Window Decoration -> Window-Specific Overrides -> User-specified overrides`
 	- Create a new "rule" with these settings:
