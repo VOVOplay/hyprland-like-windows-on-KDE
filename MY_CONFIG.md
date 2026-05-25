@@ -2,8 +2,8 @@
 > These are my settings for behavior without standard titlebars.
 
 **Settings:**
-- Alt + Left Click -> Activate, Raise & Move
-- Alt + Right Click -> Minimalize
-- Alt + D -> Close Window
-- Alt + S -> Also minimalize
-- Alt + A -> Full screen toggle 
+- Meta + Left Click -> Activate, Raise & Move
+- Meta + Right Click -> Minimalize
+- Meta + D -> Close Window
+- Meta + S -> Also minimalize
+- Meta + A -> Full screen toggle 
