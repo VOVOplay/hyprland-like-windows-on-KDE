@@ -53,5 +53,6 @@ We will use Klassy to remove the titlebar and make the windows look how we want.
 		- Regular expression to match: `.*`
 		- Hide window titlebar: Always
 
+- Note: Some applications (such as chrome or discord) won't use this style by default. To fix this, press `Alt+F3` while in the application, click `More Actions -> Configure Special Application Settings...` and there add the "No titlebar and frame" property and set it to "No"
 
 If you followed all the instructions correctly, you should now have the same look as in the [EXAMPLES](/EXAMPLES) folder.
